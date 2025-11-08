@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Calke Abbey – Volunteer Cheat Sheet</title>
+  <meta name="theme-color" content="#2f4f2f">
+  <style>
+    :root{
+      --bg:#0f1e0f;
+      --card:#152a15;
+      --muted:#dfe9df;
+      --accent:#a6d6a6;
+      --nt:#2a4b2a;
+      --ink:#ffffff;
+      --ink-dim:#cfe5cf;
+      --divider:#284228;
+      --shadow: 0 8px 24px rgba(0,0,0,0.25);
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Apple Color Emoji","Segoe UI Emoji",sans-serif; line-height:1.5;}
+    .wrap{max-width:860px;margin:0 auto;padding:16px 14px 40px;}
+    header{
+      position:sticky;top:0;backdrop-filter: blur(8px);
+      background: linear-gradient(180deg, rgba(15,30,15,.92), rgba(15,30,15,.75) 70%, rgba(15,30,15,0));
+      padding:10px 4px 8px;border-bottom:1px solid var(--divider); z-index:5;
+    }
+    .title{display:flex;align-items:center;gap:12px;}
+    .badge{
+      width:36px;height:36px;border-radius:9px;
+      display:grid;place-items:center;
+      background:radial-gradient(circle at 30% 30%, #b8e2b8 0%, #6ba86b 55%, #294b29 100%);
+      box-shadow: var(--shadow);
+    }
+    .badge svg{width:26px;height:26px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.4));}
+    h1{font-size:1.25rem;margin:0}
+    .hint{color:var(--ink-dim);font-size:.9rem}
+    .card{
+      background:linear-gradient(180deg, var(--card), #0f1e0f);
+      border:1px solid var(--divider); border-radius:18px; padding:14px 14px; margin:14px 0; box-shadow:var(--shadow);
+    }
+    .section-title{margin:0 0 8px 0; font-size:1.05rem}
+    .pill{display:inline-block; padding:2px 8px; border-radius:999px; background:#1f3a1f; color:var(--ink-dim); font-size:.8rem; border:1px solid var(--divider)}
+    details{border:1px solid var(--divider);border-radius:14px;padding:10px 12px;background:#0e1c0e;margin:10px 0}
+    details > summary{cursor:pointer; list-style:none; font-weight:600}
+    details > summary::-webkit-details-marker{display:none}
+    details[open]{background:#112211}
+    ul,ol{padding-left:1.1rem}
+    .grid{display:grid; gap:10px}
+    .two{grid-template-columns:1fr}
+    @media(min-width:720px){ .two{grid-template-columns:1fr 1fr} }
+    .kv{display:grid; grid-template-columns: 140px 1fr; gap:6px; font-size:.98rem}
+    .small{font-size:.95rem}
+    .table{width:100%;border-collapse:collapse}
+    .table th,.table td{border:1px solid var(--divider);padding:8px 10px;vertical-align:top}
+    .table th{background:#173117}
+    .footer{opacity:.8;font-size:.8rem;margin-top:18px}
+    .mono{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;}
+    .cta{display:inline-block; margin-top:8px; padding:8px 12px; border:1px solid var(--divider); border-radius:12px; text-decoration:none; color:var(--ink); background:#1a311a}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="title">
+      <div class="badge" aria-hidden="true">
+        <!-- Simple oak leaf-ish icon -->
+        <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true">
+          <path d="M11.2 2.5c2.8 0 4.8 1.7 5.5 3.7 1.6-.5 3.3.1 4.3 1.5-1 2-3.1 2.7-4.9 2.4.6 2.3-.3 4.7-2.8 6.2-.9.6-1.9 1-3 1.2l.1 2.7c0 .8-1.2.9-1.4.1l-.6-2.5c-1.7.2-3.5-.2-5.1-1.1 0-1.4.8-2.7 2-3.3-1.1-1.2-1.6-2.7-1.2-4.3 1.2.2 2.5 0 3.6-.6C8.2 6.3 9 5.2 10.2 4.5l.2-2z"/>
+        </svg>
+      </div>
+      <div>
+        <h1>Calke Abbey — Volunteer Cheat Sheet</h1>
+        <div class="hint">Offline-ready · Add to Home Screen for instant access</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="card">
+      <p class="small">This quick-ref is based on information from the National Trust’s Calke Abbey pages. It’s saved locally on your device and works without signal once opened once.</p>
+      <a class="cta" href="#" id="installButton" hidden>Install to Home Screen</a>
+    </div>
+
+    <section class="card">
+      <h2 class="section-title">What is Calke Abbey?</h2>
+      <ul>
+        <li>A <strong>country house</strong> on the site of a <strong>12th‑century Augustinian priory</strong>.</li>
+        <li>Run by the <strong>National Trust (since 1985)</strong>.</li>
+        <li>Presented as the <strong>“Unstately Home”</strong> — conserved in a thoughtful state of decline.</li>
+        <li>Tells the story of changing fortunes of English country houses.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Key History — Quick Timeline</h2>
+      <ul class="small">
+        <li><strong>12th century</strong> — Augustinian priory founded.</li>
+        <li><strong>1538</strong> — Priory dissolved (Henry VIII).</li>
+        <li><strong>1622</strong> — Estate bought by <strong>Sir Henry Harpur</strong>.</li>
+        <li><strong>1701–1704</strong> — Present mansion built.</li>
+        <li><strong>1800s</strong> — Natural history collecting & estate development.</li>
+        <li><strong>1924</strong> — Death of Sir Vauncey → heavy death duties → decline.</li>
+        <li><strong>1985</strong> — National Trust takes ownership.</li>
+        <li><strong>Today</strong> — House conserved “as found”.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Key Things to Mention</h2>
+      <ul>
+        <li><strong>Thousands</strong> of stored objects & collections.</li>
+        <li>Rooms with <strong>peeling paint & clutter</strong> — <em>on purpose</em>.</li>
+        <li>Major <strong>natural history collections</strong> in the house.</li>
+        <li><strong>Deer park</strong>, ancient trees, and nature conservation.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Brewhouse & Tunnel</h2>
+      <ul>
+        <li>Brewhouse supplied <strong>beer for the estate</strong>.</li>
+        <li>Tunnel allowed <strong>beer and goods</strong> to move quietly & efficiently between buildings.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Gardens & Grounds</h2>
+      <ul>
+        <li><strong>Walled Garden</strong> with kitchen garden, glasshouses & <strong>auricula theatre</strong>.</li>
+        <li><strong>Parkland</strong>: 600+ acres with deer, ancient oaks, and National Nature Reserve areas.</li>
+        <li>Great for <strong>walking & wildlife spotting</strong>.</li>
+      </ul>
+      <p class="small"><span class="pill">Directions (if asked)</span> From Stableyard follow signed paths — short walk to gardens.</p>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">St Giles’ Church</h2>
+      <ul>
+        <li>Medieval origins; Harpur family burials.</li>
+        <li>Peaceful spot overlooking the estate.</li>
+        <li>Short walk from the house across the stableyard.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Dogs</h2>
+      <ul>
+        <li><strong>Allowed</strong>: Parkland, stableyard and outdoor areas (on a short lead).</li>
+        <li><strong>Not allowed</strong>: Inside the house (assistance dogs excepted).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Toilets</h2>
+      <ul>
+        <li><strong>Visitor Centre</strong></li>
+        <li><strong>Stableyard</strong></li>
+        <li><em>None inside the house</em></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Fast Answers (Cheat Table)</h2>
+      <table class="table small" role="table" aria-label="Common Questions and Answers">
+        <thead><tr><th>Visitor asks…</th><th>You can say…</th></tr></thead>
+        <tbody>
+          <tr><td>“Why does it look a mess?”</td><td>It’s intentionally preserved in <strong>decline</strong> to tell the story of country house struggles.</td></tr>
+          <tr><td>“Who lived here?”</td><td>The <strong>Harpur / Harpur‑Crewe family</strong> for nearly 300 years.</td></tr>
+          <tr><td>“When did NT take over?”</td><td><strong>1985</strong>, following severe death duties and financial pressures.</td></tr>
+          <tr><td>“Why so many specimens?”</td><td><strong>Sir Vauncey</strong> amassed major <strong>natural history</strong> collections.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <p class="footer">Tip: Use your browser’s “Add to Home Screen” for a one‑tap icon. This page registers a tiny Service Worker so it opens offline.</p>
+  
+    <section class="card" id="deep-guide">
+      <h2 class="section-title">Detailed Guide &amp; Search</h2>
+      <p class="small">Type anything (e.g. “auricula theatre”, “tunnel”, “dogs”, “Vauncey”, “Old Man of Calke”). Press Enter to jump. Results are highlighted.</p>
+      <div class="card" style="background:#0d1a0d">
+        <input id="searchBox" type="search" placeholder="Search the cheat sheet…" aria-label="Search the cheat sheet" style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--divider);background:#0b170b;color:var(--ink)">
+        <div id="searchMeta" class="small" style="margin-top:8px;opacity:.85"></div>
+        <div id="searchResults" class="small" style="margin-top:8px"></div>
+      </div>
+
+      <div id="detailContent" class="grid two">
+        
+
+        <article class="card detail" data-title="History & Timeline">
+          <h3 id="history" class="section-title">History &amp; Timeline</h3>
+          <ul>
+            <li><strong>12th century</strong>: Augustinian priory founded on the site.</li>
+            <li><strong>1538</strong>: Dissolution of the Monasteries – priory closed and lands pass to the Crown.</li>
+            <li><strong>16th century</strong>: Site adapted as a Tudor house by post‑Dissolution owners.</li>
+            <li><strong>1622</strong>: Purchased by <strong>Sir Henry Harpur</strong> – start of Harpur / Harpur‑Crewe ownership.</li>
+            <li><strong>1701–1704</strong>: Present Baroque mansion built for <strong>Sir John Harpur</strong>.</li>
+            <li><strong>18th–19th centuries</strong>: Estate development; interest in natural history and collections grows within the family.</li>
+            <li><strong>1924</strong>: Death of <strong>Sir Vauncey Harpur‑Crewe</strong>; subsequent financial pressures and decline.</li>
+            <li><strong>1985</strong>: Estate passes to the <strong>National Trust</strong>.</li>
+            <li><strong>Today</strong>: Presented as an <em>“Unstately Home”</em>, conserving layers of time and decline.</li>
+          </ul>
+        
+          <details><summary>More detail</summary>
+            <p><strong>Priory origins:</strong> A small Augustinian community formed here in the 12th century; from 1172 Calke became a cell of Repton Priory. After the <em>Dissolution of the Monasteries</em> (1538), the estate changed hands and the priory buildings were adapted for domestic use.</p>
+            <p><strong>Harpur / Harpur‑Crewe era:</strong> Sir Henry Harpur purchased Calke in 1622. The present Baroque mansion was constructed 1701–1704 for Sir John Harpur and later altered (notably in the early 1800s). Family interests included estate improvement and natural‑history collecting.</p>
+            <p><strong>Twentieth century &amp; NT care:</strong> Following heavy death duties after the death of Sir Vauncey Harpur‑Crewe (1924), parts of the estate declined or were closed up. In 1985, the house and key holdings came to the National Trust, who chose to conserve Calke <em>as found</em>, revealing layers of time and under‑investment rather than restoring everything to new.</p>
+          </details>
+
+        
+          <details open><summary>Expanded timeline & context</summary>
+            <ul>
+              <li><strong>Priory (12th–16th c.):</strong> Augustinian foundation; from 1172 a cell of Repton Priory. Dissolved in <strong>1538</strong>.</li>
+              <li><strong>Post‑Dissolution:</strong> Site converted to a Tudor house by leaseholders; later ownership changes.</li>
+              <li><strong>1622:</strong> Purchased by <strong>Sir Henry Harpur</strong>; family line later becomes <strong>Harpur‑Crewe</strong>.</li>
+              <li><strong>1701–1704:</strong> Present Baroque mansion built for <strong>Sir John Harpur</strong>.</li>
+              <li><strong>Late 18th–19th c.:</strong> Estate modernisation; <strong>lime works</strong> expanded; collecting culture flourishes.</li>
+              <li><strong>Sir Vauncey (1846–1924):</strong> Builds vast <strong>natural‑history collections</strong> (eggs, shells, birds, insects).</li>
+              <li><strong>20th c. decline:</strong> Financial pressures and <strong>death duties</strong> lead to closure of rooms, deferred repairs.</li>
+              <li><strong>1985:</strong> House and estate pass to the <strong>National Trust</strong>. Approach: conserve <em>as found</em> to tell a unique story of decline.</li>
+            </ul>
+          </details>
+
+        </article>
+
+        <article class="card detail" data-title="House & Collections">
+          <h3 id="house" class="section-title">House &amp; Collections</h3>
+          <ul>
+            <li>Rooms intentionally show <strong>peeling paint, stored objects and minimal restoration</strong>.</li>
+            <li>Significant <strong>natural history collections</strong> (e.g., birds, insects, shells) associated with the Harpur‑Crewe family’s interests.</li>
+            <li>Everyday household items are retained to tell an authentic story of changing times.</li>
+            <li>Photography is generally allowed <strong>without flash</strong>; check on‑site signs.</li>
+          </ul>
+        
+          <details><summary>Collections & rooms</summary>
+            <ul>
+              <li><strong>Natural history:</strong> Extensive specimens (birds, insects, shells) collected by the family over generations, especially in the 19th–early 20th centuries.</li>
+              <li><strong>Everyday life:</strong> Domestic objects and furnishings left in situ convey how rooms were used and later mothballed.</li>
+              <li><strong>Interiors:</strong> Many spaces retain <em>peeling paint</em>, exposed plaster, stacked items and temporary conservation supports—this look is intentional.</li>
+              <li><strong>Photography:</strong> Generally permitted without flash; always follow on‑site signage and staff guidance.</li>
+            </ul>
+          </details>
+
+        
+          <details open><summary>Rooms, highlights & conservation</summary>
+            <ul>
+              <li><strong>‘Unstately’ presentation:</strong> Peeling paint, exposed plaster, stacked furniture and stored items are <em>intentional</em> to preserve authenticity.</li>
+              <li><strong>State Bed:</strong> An 18th‑century state bed with rich silk hangings discovered in storage; a showpiece amidst otherwise time‑worn interiors.</li>
+              <li><strong>Collections:</strong> Contrasts of <em>treasures and everyday life</em> — art, textiles, domestic goods, and extensive <strong>natural history</strong>.</li>
+              <li><strong>Conservation work:</strong> Ongoing stabilisation, environmental monitoring, and specialist cleaning to prevent further deterioration.</li>
+              <li><strong>Visitor etiquette:</strong> Photography usually allowed <em>without flash</em>; please follow local signage and staff guidance.</li>
+            </ul>
+          </details>
+
+        </article>
+
+        <article class="card detail" data-title="Brewhouse & Tunnel">
+          <h3 id="brewhouse" class="section-title">Brewhouse &amp; Tunnel</h3>
+          <ul>
+            <li>The <strong>Brewhouse</strong> produced beer for the household and estate.</li>
+            <li>A practical <strong>tunnel</strong> enabled movement of barrels and supplies between buildings discretely and efficiently.</li>
+          </ul>
+        
+          <details><summary>Tunnel details</summary>
+            <ul>
+              <li><strong>Purpose:</strong> A service route between the brewhouse and the house cellars for moving barrels and supplies without disturbing household activity.</li>
+              <li><strong>Experience:</strong> The tunnel forms part of the visitor route; expect <em>low headroom</em> in places—mind your head.</li>
+            </ul>
+          </details>
+
+        
+          <details open><summary>Operations & visitor notes</summary>
+            <ul>
+              <li><strong>Production:</strong> Estate beer brewed for household/staff use.</li>
+              <li><strong>Service tunnel:</strong> Practical link to move barrels and supplies under cover; some <em>low headroom</em> sections.</li>
+              <li><strong>Interpretation:</strong> Look for displays explaining estate provisioning and storage practices.</li>
+            </ul>
+          </details>
+
+        </article>
+
+        <article class="card detail" data-title="Stables & Riding School">
+          <h3 id="stables" class="section-title">Stables &amp; Riding School</h3>
+          <ul>
+            <li>Historic <strong>stableyard</strong> and riding school reflect the estate’s equestrian past.</li>
+            <li>Architecture and fittings illustrate the scale and organisation of a working country estate.</li>
+          </ul>
+        
+          <details><summary>Stableyard notes</summary>
+            <ul>
+              <li><strong>Riding School:</strong> Built to exercise and train thoroughbred horses; today also used for events.</li>
+              <li><strong>As‑found condition:</strong> Fixtures, stalls and surfaces show working‑yard fabric, conserved rather than fully refurbished.</li>
+            </ul>
+          </details>
+
+        
+          <details open><summary>Riding School & events</summary>
+            <ul>
+              <li><strong>Stableyard fabric:</strong> Stalls, cobbles and fittings convey a working yard; conserved with minimal modernisation.</li>
+              <li><strong>Riding School:</strong> Historic indoor space once for exercising horses; now also a venue (e.g., <em>weddings</em> and events).</li>
+            </ul>
+          </details>
+
+        </article>
+
+        <article class="card detail" data-title="Gardens, Orangery & Glasshouses">
+          <h3 id="gardens" class="section-title">Gardens, Orangery &amp; Glasshouses</h3>
+          <ul>
+            <li><strong>Walled Garden</strong> with productive <strong>kitchen garden</strong>.</li>
+            <li>Historic <strong>auricula theatre</strong> and <strong>orangery</strong> feature in the garden experience.</li>
+            <li>Glasshouses and borders showcase seasonal horticulture.</li>
+          </ul>
+        
+          <details><summary>Garden features</summary>
+            <ul>
+              <li><strong>Auricula theatre:</strong> A rare surviving tiered display structure for showing off primula auriculas and protecting blossoms.</li>
+              <li><strong>Orangery &amp; glasshouses:</strong> Historic structures reflecting past horticultural ambition; expect seasonal planting changes.</li>
+              <li><strong>Kitchen &amp; physic planting:</strong> Productive beds with culinary and traditional medicinal species; look for labels.</li>
+              <li><strong>Garden tunnels:</strong> A gardeners’ tunnel beneath the Pleasure Grounds allowed movement out of sight from the house.</li>
+            </ul>
+          </details>
+
+        
+          <details open><summary>Features & buildings</summary>
+            <ul>
+              <li><strong>Walled Garden:</strong> Productive kitchen garden, borders and paths.</li>
+              <li><strong>Auricula theatre:</strong> Tiered display for primulas; seasonal highlights.</li>
+              <li><strong>Orangery & glasshouses:</strong> Historic structures with changing displays and repairs over recent years.</li>
+              <li><strong>Bothy & gardeners’ buildings:</strong> Insight into working horticultural life.</li>
+              <li><strong>Gardeners’ tunnel:</strong> Discreet movement between service areas beneath the Pleasure Grounds.</li>
+              <li><strong>Seasonality:</strong> Winter structure, spring bulbs, summer borders, autumn colour.</li>
+            </ul>
+          </details>
+
+        </article>
+
+        <article class="card detail" data-title="Parkland, Deer & Ancient Trees">
+          <h3 id="parkland" class="section-title">Parkland, Deer &amp; Ancient Trees</h3>
+          <ul>
+            <li>Over <strong>600 acres</strong> of historic parkland and National Nature Reserve areas.</li>
+            <li>Home to <strong>red and fallow deer</strong>; sightings common in parkland.</li>
+            <li>Famous ancient oaks including the <strong>“Old Man of Calke”</strong>.</li>
+            <li>Waymarked walks and wildlife habitats across the estate.</li>
+          </ul>
+        
+          <details><summary>Nature & walks</summary>
+            <ul>
+              <li><strong>Ancient trees:</strong> Hundreds of veteran trees; a third of the estate is National Nature Reserve / SSSI. The famed <em>“Old Man of Calke”</em> oak is estimated around 1,200 years old.</li>
+              <li><strong>Deer:</strong> Red and fallow deer graze the parkland; give them space, especially in rutting and calving seasons.</li>
+              <li><strong>Trails:</strong> Waymarked routes include the Tramway Trail (multi‑use) and seasonal woodland walks.</li>
+            </ul>
+          </details>
+
+        
+          <details open><summary>Nature, trails & notable trees</summary>
+            <ul>
+              <li><strong>Designation:</strong> Around a <strong>third</strong> of the estate is <strong>NNR/SSSI</strong> with ancient wood‑pasture.</li>
+              <li><strong>Veteran trees:</strong> Over <strong>650 veteran trees</strong>, more than half considered <strong>ancient</strong>; includes the <strong>‘Old Man of Calke’</strong> (~1,200 years old).</li>
+              <li><strong>Deer park:</strong> <strong>Red</strong> and <strong>fallow deer</strong> present; give space during rutting/calving seasons.</li>
+              <li><strong>Walks:</strong> Waymarked routes (e.g., Tramway Trail, woodland circuits) plus seasonal access.</li>
+              <li><strong>Wildlife:</strong> Wood‑pasture habitat supports diverse fungi, invertebrates and birds.</li>
+            </ul>
+          </details>
+
+        </article>
+
+        <article class="card detail" data-title="St&nbsp;Giles’ Church">
+          <h3 id="church" class="section-title">St&nbsp;Giles’ Church</h3>
+          <ul>
+            <li>Medieval origins with later additions; associated with the estate.</li>
+            <li>Contains <strong>Harpur‑Crewe family</strong> burials.</li>
+            <li>Quiet, reflective space overlooking the park.</li>
+          </ul>
+        
+          <details><summary>Church notes</summary>
+            <ul>
+              <li><strong>Origins:</strong> Medieval foundation with later alterations; associated closely with the estate.</li>
+              <li><strong>Burials:</strong> Harpur‑Crewe family memorials and graves.</li>
+              <li><strong>Atmosphere:</strong> Quiet reflective space a short walk from the house.</li>
+            </ul>
+          </details>
+
+        
+          <details open><summary>Context & features</summary>
+            <ul>
+              <li><strong>Origins:</strong> Medieval church with later alterations, closely associated with the estate.</li>
+              <li><strong>Burials & memorials:</strong> Harpur‑Crewe family monuments.</li>
+              <li><strong>Setting:</strong> Tranquil outlook over the parkland; short walk from the house via stableyard.</li>
+            </ul>
+          </details>
+
+        </article>
+
+        <article class="card detail" data-title="Visitor Facilities & Policies">
+          <h3 id="facilities" class="section-title">Visitor Facilities &amp; Policies</h3>
+          <ul>
+            <li><strong>Toilets</strong>: Visitor Centre and Stableyard (none inside the house for visitors).</li>
+            <li><strong>Dogs</strong>: Welcome in parkland and outdoor areas on leads; assistance dogs excepted for indoor restrictions.</li>
+            <li><strong>Food &amp; Drink</strong>: Café/restaurant in the Stableyard (seasonal offerings may vary).</li>
+            <li><strong>Access</strong>: Surfaces can be uneven; a <strong>mobility buggy</strong> may operate seasonally between Visitor Centre and house.</li>
+            <li><strong>Tickets</strong>: Busy days can use <strong>timed entry</strong> for the house; members scan cards at the Visitor Centre.</li>
+          </ul>
+        
+          <details><summary>Practical info</summary>
+            <ul>
+              <li><strong>Toilets:</strong> Visitor Centre and Stableyard; none inside the house for visitors.</li>
+              <li><strong>Dogs:</strong> Welcome in parkland and outdoor areas on short leads; assistance dogs excepted indoors where signed.</li>
+              <li><strong>Access:</strong> Surfaces can be uneven; a seasonal mobility buggy may run between arrival and the house—check on the day.</li>
+              <li><strong>House entry:</strong> Timed entry may operate on busy days; members scan cards at arrival.</li>
+            </ul>
+          </details>
+
+        
+          <details open><summary>Facilities, dogs & access</summary>
+            <ul>
+              <li><strong>Toilets:</strong> Visitor Centre & Stableyard; none inside the house for visitors.</li>
+              <li><strong>Dogs:</strong> Assistance dogs only inside house, toilets and church. Outdoors follow zone guidance (see <em>Dog‑walking Guide</em> PDF); <strong>no shaded parking</strong>, do not leave dogs in cars.</li>
+              <li><strong>Access:</strong> Surfaces can be uneven; seasonal mobility buggy may run between arrival and house; check on‑day information.</li>
+              <li><strong>Timed entry:</strong> House may use timed tickets at peak times; members scan at arrival.</li>
+            </ul>
+          </details>
+          <details><summary>Dog‑walking zones quick reference</summary>
+            <ul>
+              <li><strong>Green:</strong> Off‑lead allowed if under close control and in sight; recall required.</li>
+              <li><strong>Amber:</strong> Dogs on a short lead at all times.</li>
+              <li><strong>Red:</strong> Only registered assistance dogs.</li>
+              <li><strong>Livestock:</strong> Longhorn cattle and Portland sheep are present in some areas — keep dogs on short leads where signed.</li>
+            </ul>
+          </details>
+
+        </article>
+
+        <article class="card detail" data-title="Fast Facts & Talking Points">
+          <h3 id="facts" class="section-title">Fast Facts &amp; Talking Points</h3>
+          <ul>
+            <li>“The house where <strong>time stood still</strong>.”</li>
+            <li>Shows the <strong>20th‑century decline</strong> of country house estates.</li>
+            <li><strong>Thousands of objects</strong> remain in situ, revealing daily life and collecting habits.</li>
+            <li>Conservation approach is to <strong>stabilise not fully restore</strong>, preserving authenticity.</li>
+          </ul>
+        
+          <details open><summary>Talking points</summary>
+            <ul>
+              <li>“Calke Abbey: the house where <strong>time stood still</strong>.”</li>
+              <li>Conservation approach focuses on <em>stabilising</em> rather than <em>restoring</em> to grand splendour.</li>
+              <li>Collections reveal both <strong>curiosity and everyday life</strong> across centuries.</li>
+            </ul>
+          </details>
+
+        
+          <details open><summary>Extra talking points</summary>
+            <ul>
+              <li><strong>Contrast:</strong> Lavish items like the <em>State Bed</em> sit alongside decayed everyday objects.</li>
+              <li><strong>Interpretation aim:</strong> Show the economic and social pressures that led to decline in the 20th century.</li>
+              <li><strong>Conservation ethos:</strong> Stabilise, document and reveal layers of time rather than over‑restore.</li>
+            </ul>
+          </details>
+
+        </article>
+      
+        
+        <details>
+          <summary style="font-weight:600">Official Visitor Map (PDF)</summary>
+          <article class="card detail" data-title="Official Visitor Map">
+          <h3 id="map" class="section-title">Official Visitor Map (PDF)</h3>
+          <p class="small">This is the National Trust visitor map for Calke Abbey. It will be cached for offline use once loaded.</p>
+          <div class="card" style="background:#0d1a0d">
+            <object data="https://nt.global.ssl.fastly.net/binaries/content/assets/website/national/regions/peak-district-derbyshire/places/calke-abbey/pdf/calke-visitor-maps.pdf" type="application/pdf" width="100%" height="520" aria-label="Calke Abbey visitor map PDF">
+              <p class="small">If the PDF doesn't display, tap to open: 
+                <a class="cta" href="https://nt.global.ssl.fastly.net/binaries/content/assets/website/national/regions/peak-district-derbyshire/places/calke-abbey/pdf/calke-visitor-maps.pdf">Open visitor map</a>
+              </p>
+            </object>
+            <button id="cacheMap" class="cta" style="margin-top:10px">Cache this map for offline use</button>
+            <div id="cacheStatus" class="small" style="margin-top:6px;opacity:.85"></div>
+          </div>
+        </article>
+        </details>
+    
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Create a minimal manifest via Blob so we stay single-file
+    (function(){
+      const svgIcon = `<?xml version="1.0" encoding="UTF-8"?>
+      <svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 24 24">
+        <defs>
+          <linearGradient id="g" x1="0" x2="1">
+            <stop offset="0" stop-color="#b8e2b8"/>
+            <stop offset="1" stop-color="#2a4b2a"/>
+          </linearGradient>
+        </defs>
+        <rect width="24" height="24" fill="url(#g)"/>
+        <path d="M11.2 2.5c2.8 0 4.8 1.7 5.5 3.7 1.6-.5 3.3.1 4.3 1.5-1 2-3.1 2.7-4.9 2.4.6 2.3-.3 4.7-2.8 6.2-.9.6-1.9 1-3 1.2l.1 2.7c0 .8-1.2.9-1.4.1l-.6-2.5c-1.7.2-3.5-.2-5.1-1.1 0-1.4.8-2.7 2-3.3-1.1-1.2-1.6-2.7-1.2-4.3 1.2.2 2.5 0 3.6-.6C8.2 6.3 9 5.2 10.2 4.5l.2-2z" fill="#fff"/>
+      </svg>`;
+      // Convert SVG to a data URL
+      const iconUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgIcon);
+
+      const manifest = {
+        "name": "Calke Abbey – Volunteer Cheat Sheet",
+        "short_name": "Calke Cheat",
+        "start_url": ".",
+        "display": "standalone",
+        "background_color": "#0f1e0f",
+        "theme_color": "#2a4b2a",
+        "icons": [
+          {"src": iconUrl, "sizes": "192x192", "type": "image/svg+xml"},
+          {"src": iconUrl, "sizes": "512x512", "type": "image/svg+xml"}
+        ]
+      };
+      const blob = new Blob([JSON.stringify(manifest)], {type: 'application/manifest+json'});
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('link');
+      link.rel = 'manifest';
+      link.href = url;
+      document.head.appendChild(link);
+    })();
+
+    // Single-file Service Worker via Blob to cache this page for offline use
+    (function(){
+      if(!('serviceWorker' in navigator)) return;
+      const swCode = `
+        const MAP_URL = 'https://nt.global.ssl.fastly.net/binaries/content/assets/website/national/regions/peak-district-derbyshire/places/calke-abbey/pdf/calke-visitor-maps.pdf';
+
+        self.addEventListener('install', (e) => {
+          e.waitUntil((async () => {
+            const cache = await caches.open('calke-cheat-v1');
+            // Cache the root request (this file)
+            const req = new Request(self.registration.scope, {mode:'no-cors'});
+            try { await cache.add(req).catch(()=>{});
+            try { await cache.add(new Request(MAP_URL, {mode:'no-cors'})); } catch(e) { /* opaque ok or blocked */ } } catch(e){ /* ignore */ }
+            self.skipWaiting();
+          })());
+        });
+        self.addEventListener('activate', (e) => {
+          e.waitUntil(self.clients.claim());
+        });
+        self.addEventListener('fetch', (e) => {
+          e.respondWith((async () => {
+            const cache = await caches.open('calke-cheat-v1');
+            const cached = await cache.match(e.request);
+            if (cached) return cached;
+            try {
+              const res = await fetch(e.request);
+              // only cache GET same-origin requests
+              if (e.request.method === 'GET' && new URL(e.request.url).origin === self.location.origin) {
+                cache.put(e.request, res.clone());
+              }
+              return res;
+            } catch(err) {
+              // Offline fallback: serve cached root for navigations
+              if (e.request.mode === 'navigate') {
+                const root = await cache.match(self.registration.scope);
+                if (root) return root;
+              }
+              throw err;
+            }
+          })());
+        });
+      `;
+      const swBlob = new Blob([swCode], {type:'text/javascript'});
+      const swUrl = URL.createObjectURL(swBlob);
+      navigator.serviceWorker.register(swUrl).catch(()=>{});
+    })();
+
+    // Simple prompt for Install to Home Screen on supported browsers
+    let deferredPrompt;
+    const installButton = document.getElementById('installButton');
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      installButton.hidden = false;
+    });
+    installButton?.addEventListener('click', async () => {
+      installButton.hidden = true;
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        await deferredPrompt.userChoice;
+        deferredPrompt = null;
+      }
+    });
+  </script>
+
+  <script>
+    (function(){
+      const box = document.getElementById('searchBox');
+      const results = document.getElementById('searchResults');
+      const meta = document.getElementById('searchMeta');
+      const container = document.getElementById('detailContent');
+      const details = Array.from(container.querySelectorAll('.detail'));
+      
+      // Helper to strip previous highlights
+      function clearMarks(root){
+        root.querySelectorAll('mark[data-hl]').forEach(m => {
+          const parent = m.parentNode;
+          parent.replaceChild(document.createTextNode(m.textContent), m);
+          parent.normalize();
+        });
+      }
+
+      function highlight(el, query){
+        const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
+        const q = query.toLowerCase();
+        let count = 0;
+        const nodes = [];
+        while(walker.nextNode()){
+          nodes.push(walker.currentNode);
+        }
+        nodes.forEach(node => {
+          const text = node.nodeValue;
+          const idx = text.toLowerCase().indexOf(q);
+          if(q && idx !== -1){
+            const before = document.createTextNode(text.slice(0, idx));
+            const match = document.createElement('mark');
+            match.setAttribute('data-hl','');
+            match.textContent = text.slice(idx, idx + q.length);
+            const after = document.createTextNode(text.slice(idx + q.length));
+            const frag = document.createDocumentFragment();
+            frag.appendChild(before); frag.appendChild(match); frag.appendChild(after);
+            node.parentNode.replaceChild(frag, node);
+            count++;
+          }
+        });
+        return count;
+      }
+
+      function search(q){
+        const query = q.trim();
+        results.innerHTML = '';
+        meta.textContent = '';
+        let totalHits = 0;
+        details.forEach(section => clearMarks(section));
+
+        if(!query){
+          return;
+        }
+        const hits = [];
+        details.forEach(section => {
+          const title = section.getAttribute('data-title') || section.querySelector('h3')?.textContent || 'Section';
+          // Count matches
+          const clone = section.cloneNode(true);
+          const tmp = document.createElement('div');
+          tmp.appendChild(clone);
+          const text = tmp.textContent.toLowerCase();
+          const count = (text.match(new RegExp(query.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&'), 'g')) || []).length;
+          if(count > 0){
+            hits.push({section, title, count});
+          }
+        });
+
+        // Highlight and build results
+        hits.forEach((h,i) => {
+          totalHits += highlight(h.section, query);
+          const id = h.section.querySelector('h3')?.id || '';
+          const a = document.createElement('a');
+          a.href = id ? ('#' + id) : '#';
+          a.textContent = `${h.title} (${h.count})`;
+          a.className = 'cta';
+          a.addEventListener('click', (e) => {
+            e.preventDefault();
+            h.section.scrollIntoView({behavior:'smooth', block:'start'});
+          });
+          const wrap = document.createElement('div');
+          wrap.appendChild(a);
+          results.appendChild(wrap);
+        });
+
+        meta.textContent = totalHits ? `${totalHits} match${totalHits!==1?'es':''} across ${hits.length} section${hits.length!==1?'s':''}.` : 'No matches.';
+
+        // Jump to first hit
+        if(hits[0]){
+          hits[0].section.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      }
+
+      box?.addEventListener('keydown', (e) => {
+        if(e.key === 'Enter'){
+          search(box.value);
+        }
+      });
+    })();
+  </script>
+
+  <script>
+    (function(){
+      const btn = document.getElementById('cacheMap');
+      const status = document.getElementById('cacheStatus');
+      const MAP_URL = 'https://nt.global.ssl.fastly.net/binaries/content/assets/website/national/regions/peak-district-derbyshire/places/calke-abbey/pdf/calke-visitor-maps.pdf';
+      btn?.addEventListener('click', async () => {
+        if(!('caches' in window)) { status.textContent = 'Caching not supported on this browser.'; return; }
+        status.textContent = 'Caching map...';
+        try {
+          const cache = await caches.open('calke-cheat-v1');
+          await cache.add(new Request(MAP_URL, {mode:'no-cors'}));
+          status.textContent = 'Map cached. It should open offline now.';
+        } catch(e){
+          status.textContent = 'Could not cache map (maybe offline or blocked). You can still open it when online and it will usually stay available.';
+        }
+      });
+    })();
+  </script>
+
+  <script>
+    // --- IndexedDB helpers for storing the user's snapshot ---
+    (function(){
+      const DB_NAME = 'calke-cheat-db';
+      const STORE = 'assets';
+      function openDB(){
+        return new Promise((resolve, reject) => {
+          const req = indexedDB.open(DB_NAME, 1);
+          req.onupgradeneeded = () => {
+            const db = req.result;
+            if(!db.objectStoreNames.contains(STORE)){
+              db.createObjectStore(STORE);
+            }
+          };
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => reject(req.error);
+        });
+      }
+      async function dbPut(key, value){
+        const db = await openDB();
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE, 'readwrite');
+          tx.objectStore(STORE).put(value, key);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+      }
+      async function dbGet(key){
+        const db = await openDB();
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE, 'readonly');
+          const req = tx.objectStore(STORE).get(key);
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => reject(req.error);
+        });
+      }
+      async function dbDel(key){
+        const db = await openDB();
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE, 'readwrite');
+          tx.objectStore(STORE).delete(key);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+      }
+
+      const fileInput = document.getElementById('mapFile');
+      const saveBtn = document.getElementById('saveMapImg');
+      const clearBtn = document.getElementById('clearMap');
+      const statusEl = document.getElementById('saveStatus');
+      const img = document.getElementById('mapImg');
+      const placeholder = document.getElementById('placeholder');
+
+      async function loadStored(){
+        try{
+          const blob = await dbGet('map-snapshot');
+          if(blob){
+            const url = URL.createObjectURL(blob);
+            img.src = url;
+            img.style.display = 'block';
+            placeholder.style.display = 'none';
+            img.onload = () => {
+              // Reset transform on load
+              setTransform(1, 0, 0);
+              fitToViewer();
+            };
+          }
+        }catch(e){/* ignore */}
+      }
+
+      saveBtn?.addEventListener('click', async () => {
+        const f = fileInput?.files?.[0];
+        if(!f){ statusEl.textContent = 'Choose an image first.'; return; }
+        try{
+          await dbPut('map-snapshot', f);
+          statusEl.textContent = 'Snapshot saved for offline use.';
+          await loadStored();
+        }catch(e){
+          statusEl.textContent = 'Couldn’t save snapshot.';
+        }
+      });
+
+      clearBtn?.addEventListener('click', async () => {
+        try{
+          await dbDel('map-snapshot');
+          img.style.display = 'none';
+          img.src = '';
+          placeholder.style.display = 'grid';
+          statusEl.textContent = 'Removed.';
+        }catch(e){
+          statusEl.textContent = 'Couldn’t remove.';
+        }
+      });
+
+      // --- Pan & Zoom logic ---
+      const wrap = document.getElementById('viewerWrap');
+      const inner = document.getElementById('viewerInner');
+      let scale = 1, tx = 0, ty = 0;
+
+      function setTransform(s, x, y){
+        scale = s; tx = x; ty = y;
+        inner.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
+      }
+      function fitToViewer(){
+        if(!img || img.style.display==='none') return;
+        const vw = wrap.clientWidth, vh = wrap.clientHeight;
+        const iw = img.naturalWidth, ih = img.naturalHeight;
+        if(!iw || !ih) return;
+        const k = Math.min(vw/iw, vh/ih);
+        // center
+        const ox = (vw - iw*k)/2;
+        const oy = (vh - ih*k)/2;
+        // place image at 0,0 inside inner; translate to center
+        img.style.left = '0px'; img.style.top = '0px';
+        // Reset inner then translate
+        setTransform(1, 0, 0);
+        // Use CSS width/height via transform scale: we scale the container instead
+        // Start zoom level to fit
+        setTransform(k, ox, oy);
+      }
+      window.addEventListener('resize', fitToViewer);
+
+      // Dragging
+      let dragging = false, lastX=0, lastY=0;
+      wrap.addEventListener('pointerdown', (e)=>{
+        if(img.style.display==='none') return;
+        dragging = true; lastX = e.clientX; lastY = e.clientY; wrap.setPointerCapture(e.pointerId);
+      });
+      wrap.addEventListener('pointermove', (e)=>{
+        if(!dragging) return;
+        const dx = e.clientX - lastX, dy = e.clientY - lastY;
+        lastX = e.clientX; lastY = e.clientY;
+        setTransform(scale, tx + dx, ty + dy);
+      });
+      wrap.addEventListener('pointerup', ()=> dragging=false);
+      wrap.addEventListener('pointercancel', ()=> dragging=false);
+
+      // Wheel zoom
+      wrap.addEventListener('wheel', (e)=>{
+        if(img.style.display==='none') return;
+        e.preventDefault();
+        const rect = wrap.getBoundingClientRect();
+        const cx = e.clientX - rect.left;
+        const cy = e.clientY - rect.top;
+        const delta = -e.deltaY;
+        const factor = Math.exp(delta * 0.001); // smooth
+        const newScale = Math.min(10, Math.max(0.1, scale * factor));
+        // Zoom towards cursor
+        const dx = cx - tx;
+        const dy = cy - ty;
+        const nx = cx - dx * (newScale/scale);
+        const ny = cy - dy * (newScale/scale);
+        setTransform(newScale, nx, ny);
+      }, {passive:false});
+
+      // Double-tap/click zoom toggle
+      let lastTap = 0;
+      wrap.addEventListener('click', (e)=>{
+        const now = Date.now();
+        if(now - lastTap < 350){
+          // toggle
+          if(scale < 1.5){
+            // zoom in around click
+            const rect = wrap.getBoundingClientRect();
+            const cx = e.clientX - rect.left;
+            const cy = e.clientY - rect.top;
+            const newScale = 2;
+            const dx = cx - tx;
+            const dy = cy - ty;
+            const nx = cx - dx * (newScale/scale);
+            const ny = cy - dy * (newScale/scale);
+            setTransform(newScale, nx, ny);
+          } else {
+            fitToViewer();
+          }
+        }
+        lastTap = now;
+      });
+
+      document.getElementById('resetView')?.addEventListener('click', fitToViewer);
+
+      // Load any stored snapshot at startup
+      loadStored().then(fitToViewer);
+    })();
+  </script>
+</body>
+</html>
