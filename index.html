@@ -72,6 +72,9 @@
         <div class="hint">Offline-ready · Add to Home Screen for instant access</div>
       </div>
     </div>
+    <div style="margin-top:12px">
+      <input id="searchBoxTop" type="search" placeholder="Search the cheat sheet…" aria-label="Search the cheat sheet" style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--divider);background:#0b170b;color:var(--ink)">
+    </div>
   </header>
 
   <main class="wrap">
@@ -584,6 +587,7 @@
   <script>
     (function(){
       const box = document.getElementById('searchBox');
+      const boxTop = document.getElementById('searchBoxTop');
       const results = document.getElementById('searchResults');
       const meta = document.getElementById('searchMeta');
       const container = document.getElementById('detailContent');
@@ -676,6 +680,14 @@
       box?.addEventListener('keydown', (e) => {
         if(e.key === 'Enter'){
           search(box.value);
+          if(boxTop) boxTop.value = box.value;
+        }
+      });
+
+      boxTop?.addEventListener('keydown', (e) => {
+        if(e.key === 'Enter'){
+          search(boxTop.value);
+          if(box) box.value = boxTop.value;
         }
       });
     })();
